@@ -1,0 +1,8 @@
+/Users/muhammadaldofahrezy/Documents/College/Semester 4/3. ADPRO/8. Quiz/problems/networking/rust/target/debug/deps/icu_normalizer-3b11ed9b168d0b9d.d: /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/lib.rs /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/properties.rs /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/provider.rs /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/uts46.rs
+
+/Users/muhammadaldofahrezy/Documents/College/Semester 4/3. ADPRO/8. Quiz/problems/networking/rust/target/debug/deps/libicu_normalizer-3b11ed9b168d0b9d.rmeta: /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/lib.rs /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/properties.rs /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/provider.rs /Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/uts46.rs
+
+/Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/lib.rs:
+/Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/properties.rs:
+/Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/provider.rs:
+/Users/muhammadaldofahrezy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/icu_normalizer-2.2.0/src/uts46.rs:
