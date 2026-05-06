@@ -5,6 +5,8 @@
 - Starter project: [problems/concurrency/java-springboot](problems/concurrency/java-springboot) dan [problems/concurrency/rust](problems/concurrency/rust)
 - Soal quiz: implement fitur yang diminta di bawah ini dan jawab pertanyaan konseptualnya
 
+> Catatan untuk quiz 3: programming problem Rust yang dipakai adalah Problem 4 (Arc + Mutex shared counter). Problem lain dipakai sebagai pertanyaan singkat / conceptual essay.
+
 ## Cara Mengerjakan
 
 1. Pilih bahasa yang ingin dikerjakan untuk tiap problem.

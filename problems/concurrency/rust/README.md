@@ -2,25 +2,28 @@
 
 ## Problem
 
-Implement concurrent producer-consumer pattern dengan `std::sync::mpsc::channel`.
+Buat thread-safe shared counter menggunakan `Arc<Mutex<usize>>`.
 
-Target awal:
+Target:
 
-- 3 producer thread
-- 1 consumer thread
-- hitung total sum
-- stop saat semua producer selesai
+- spawn 10 threads
+- setiap thread increment counter 1000x
+- final count harus 10_000
+- pastikan tidak ada data race
+- gunakan `Arc` untuk share ownership antar thread
+- gunakan `Mutex` untuk sinkronisasi akses mutable state
 
 ## Pertanyaan quiz
 
-1. Mengapa Rust memakai ownership model untuk concurrency?
-2. Jelaskan bagaimana `mpsc` bekerja.
-3. Apa yang terjadi jika sender tidak di-drop?
+1. Jelaskan peran `Arc` vs `Mutex`.
+2. Kenapa `counter` harus di-clone sebelum dipindah ke thread?
+3. Bagaimana borrow checker membantu mencegah data race?
+4. Kapan `Atomic` lebih cocok daripada `Mutex`?
 
 ## Starter notes
 
-- `src/main.rs` berisi placeholder agar project langsung terbuka sebagai Cargo project.
-- Implementasi final bisa ditulis langsung di file ini atau dipisah ke modul lain.
+- `src/main.rs` sudah menyiapkan struktur program, tetapi logic increment masih TODO.
+- Mulai dari helper `increment_counter` dan pastikan final count mencapai 10_000.
 
 ## Run
 
