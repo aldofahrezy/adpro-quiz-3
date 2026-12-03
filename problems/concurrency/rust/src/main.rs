@@ -6,10 +6,10 @@ const INCREMENTS_PER_THREAD: usize = 1_000;
 
 fn main() {
     let counter = Arc::new(Mutex::new(0usize));
-    let mut handles = Vec::with_capacity(THREAD_COUNT);
+    let mut handles = Vec::with_capacity(THREAD_COUNT); //vec dengan size 10
 
     for _ in 0..THREAD_COUNT {
-        let counter = Arc::clone(&counter);
+        let counter = Arc::clone(&counter); // add reference count
         handles.push(thread::spawn(move || {
             increment_counter(counter, INCREMENTS_PER_THREAD);
         }));
@@ -27,8 +27,9 @@ fn main() {
 }
 
 fn increment_counter(counter: Arc<Mutex<usize>>, times: usize) {
-    let _ = counter;
-    let _ = times;
-
     // TODO: lock the counter and increment it safely.
+    for _ in 0..times {
+        let mut num = counter.lock().unwrap();
+        *num += 1;
+    }
 }
